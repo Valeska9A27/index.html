@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Menu icon <title>
+            <link rel="stylesheet" href="style.css">
+            <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/">
+    </head>
+        <body>
+            <header>
+                <a href="#"><i class="fa fa-arrrow-circle-right"></i> product </a>
+                    <a href="#"><i class="fa fa-wrench"></i> service </a>
+                        <a href="#"><i class="fa fa-user-circle"></i> about </a>
+                             <a href="#"><i class="fa fa-envelope"></i> contact us </a>
+            </nav>
+        </header>
+        <section class="home" id="home">
+            <Div class="welcome">
+                <h1>Welcome to Spark auto space</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                     Vestibulum vel lacus vitae quam consectetur congue. Curabitur nec sem sollicitudin,
+                    feugiat massa eu, dictum eros. Morbi quis lorem in lacus viverra tristique a sed urna. 
+                    Mauris quis tellus aliquam, laoreet orci sed, ultricies urna. Curabitur molestie 
+                    consectetur consequat. Nunc ullamcorper tortor metus, id sodales lectus mollis mollis. 
+                    Integer eget justo eleifend, condimentum tortor eu, porttitor nulla. 
+                    Nam ut tincidunt tellus. Quisque augue orci, pellentesque sed fermentum eu, 
+                    suscipit sed sem. Etiam laoreet justo in nulla pharetra aliquam.</p>
+
+                    
+    </html>
+    </body>
+    
+     
